@@ -1,11 +1,14 @@
 
-const CACHE_NAME = "isfahan-pwa-v8";
+const CACHE_NAME = "isfahan-pwa-v9";
 
 const APP_FILES = [
   "./",
   "./index.html",
   "./about.html",
   "./places.html",
+  "./account.html",
+  "./account.css",
+  "./account.js",
   "./chehel-sotoun.html",
   "./jame-mosque.html",
   "./khajoo.html",
